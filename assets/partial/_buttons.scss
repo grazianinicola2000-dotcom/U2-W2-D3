@@ -12,7 +12,8 @@
     @include btn;
     background-color: $btn-bg;
     &:hover {
-      opacity: 50%;
+      color: $btn-bg;
+      background-color: white;
     }
   }
 }

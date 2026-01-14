@@ -12,7 +12,12 @@
 @mixin grid($col) {
   display: flex;
   flex-wrap: wrap;
+  justify-content: center;
   gap: 5px;
+  > * {
+    width: calc(90% /#{$col});
+    @include floating2;
+  }
 }
 
 @mixin space-between {
