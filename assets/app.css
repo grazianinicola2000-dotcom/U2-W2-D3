@@ -141,11 +141,11 @@ table {
   }
 }
 #header * {
-  animation: translation 500ms linear forwards;
+  animation: translation 1s linear forwards;
 }
 
 main * {
-  animation: translation 500ms linear forwards;
+  animation: translation 1s linear forwards;
 }
 
 .fw-100 {
