@@ -1,0 +1,46 @@
+@mixin floating1 {
+  border-radius: 10px;
+  border: 1px solid #b278f5;
+  box-shadow: 0px 6px 77px -3px rgba(0, 0, 0, 0.75);
+}
+
+@mixin floating2 {
+  border-radius: 10px;
+  box-shadow: 0px 6px 77px -33px rgba(0, 0, 0, 0.75);
+}
+
+@mixin grid($col) {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 5px;
+}
+
+@mixin space-between {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.space-between {
+  @include space-between;
+}
+
+@mixin center {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.center {
+  @include center;
+}
+
+@mixin start {
+  display: flex;
+  justify-content: start;
+  align-items: center;
+}
+
+.start {
+  @include start;
+}

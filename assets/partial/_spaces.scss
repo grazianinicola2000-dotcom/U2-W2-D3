@@ -1,0 +1,98 @@
+$sizes: (
+  3xs: 256px,
+  2xs: 288px,
+  xs: 320px,
+  s: 384px,
+  stnrd: 448px,
+  md: 512px,
+  lg: 576px,
+  xl: 672px,
+  2xl: 768px,
+  3xl: 896px,
+  4xl: 1024px,
+  5xl: 1152px,
+  6xl: 1280px,
+  full: 100%,
+  auto: auto,
+  half: 50%,
+  25: 25%,
+  75: 75%,
+);
+
+@each $name, $value in $sizes {
+  .w-#{$name} {
+    width: $value;
+  }
+}
+
+$spaces: (
+  3xs: 2px,
+  2xs: 4px,
+  xs: 8px,
+  s: 12px,
+  stnrd: 16px,
+  md: 20px,
+  lg: 24px,
+  xl: 32px,
+  2xl: 40px,
+  3xl: 48px,
+  4xl: 64px,
+  5xl: 96px,
+);
+
+@each $name, $value in $spaces {
+  .m-#{$name} {
+    margin: $value;
+  }
+  .p-#{$name} {
+    padding: $value;
+  }
+}
+
+$x: (
+  3xs: 0px 2px,
+  2xs: 0px 4px,
+  xs: 0px 8px,
+  s: 0px 12px,
+  stnrd: 0px 16px,
+  md: 0px 20px,
+  lg: 0px 24px,
+  xl: 0px 32px,
+  2xl: 0px 40px,
+  3xl: 0px 48px,
+  4xl: 0px 64px,
+  5xl: 0px 96px,
+);
+
+@each $name, $value in $x {
+  .mx-#{$name} {
+    margin: $value;
+  }
+  .px-#{$name} {
+    padding: $value;
+  }
+}
+
+$y: (
+  3xs: 2px 0px,
+  2xs: 4px 0px,
+  xs: 8px 0px,
+  s: 12px 0px,
+  stnrd: 16px 0px,
+  md: 20px 0px,
+  lg: 24px 0px,
+  xl: 32px 0px,
+  2xl: 40px 0px,
+  3xl: 48px 0px,
+  4xl: 64px 0px,
+  5xl: 96px 0px,
+);
+
+@each $name, $value in $y {
+  .my-#{$name} {
+    margin: $value;
+  }
+  .py-#{$name} {
+    padding: $value;
+  }
+}

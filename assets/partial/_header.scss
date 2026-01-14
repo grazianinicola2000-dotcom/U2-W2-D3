@@ -1,0 +1,42 @@
+#header {
+  background-color: $bg-hero;
+  padding: 20px 10%;
+}
+
+#navBar a {
+  text-decoration: none;
+  color: $text-color;
+  font-size: 14px;
+}
+
+#navBar h3 {
+  font-weight: 800;
+}
+
+#hero {
+  display: flex;
+}
+
+#hero h1 {
+  font-size: 60px;
+  font-weight: 900;
+  color: $color-h1;
+}
+
+#h1Section {
+  margin-top: 100px;
+}
+
+#h1Section p {
+  padding: 15px;
+  color: $text-color;
+  font-weight: 100;
+  font-size: 14px;
+  line-height: 20px;
+}
+
+#hero img {
+  @include floating1;
+  position: relative;
+  bottom: -80px;
+}

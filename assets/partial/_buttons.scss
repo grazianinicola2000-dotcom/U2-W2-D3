@@ -1,0 +1,18 @@
+@mixin btn {
+  padding: 20px 20px;
+  color: white;
+  font-size: 12px;
+  border: none;
+  border-radius: 5px;
+  margin-inline: 2px;
+}
+
+@each $nthOfBtn, $btn-bg in $btns-bg {
+  #btn#{$nthOfBtn} {
+    @include btn;
+    background-color: $btn-bg;
+    &:hover {
+      opacity: 50%;
+    }
+  }
+}

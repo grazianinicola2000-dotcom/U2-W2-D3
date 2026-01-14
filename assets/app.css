@@ -1,0 +1,670 @@
+@import url("https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap");
+html,
+body,
+div,
+span,
+applet,
+object,
+iframe,
+h1,
+h2,
+h3,
+h4,
+h5,
+h6,
+p,
+blockquote,
+pre,
+a,
+abbr,
+acronym,
+address,
+big,
+cite,
+code,
+del,
+dfn,
+em,
+img,
+ins,
+kbd,
+q,
+s,
+samp,
+small,
+strike,
+strong,
+sub,
+sup,
+tt,
+var,
+b,
+u,
+i,
+center,
+dl,
+dt,
+dd,
+ol,
+ul,
+li,
+fieldset,
+form,
+label,
+legend,
+table,
+caption,
+tbody,
+tfoot,
+thead,
+tr,
+th,
+td,
+article,
+aside,
+canvas,
+details,
+embed,
+figure,
+figcaption,
+footer,
+header,
+hgroup,
+menu,
+nav,
+output,
+ruby,
+section,
+summary,
+time,
+mark,
+audio,
+video {
+  margin: 0;
+  padding: 0;
+  border: 0;
+  font-size: 100%;
+  font: inherit;
+  vertical-align: baseline;
+}
+
+/* HTML5 display-role reset for older browsers */
+article,
+aside,
+details,
+figcaption,
+figure,
+footer,
+header,
+hgroup,
+menu,
+nav,
+section {
+  display: block;
+}
+
+body {
+  line-height: 1;
+}
+
+ol,
+ul {
+  list-style: none;
+}
+
+blockquote,
+q {
+  quotes: none;
+}
+
+blockquote:before,
+blockquote:after,
+q:before,
+q:after {
+  content: "";
+  content: none;
+}
+
+table {
+  border-collapse: collapse;
+  border-spacing: 0;
+}
+
+.fw-100 {
+  font-size: 100;
+}
+
+.fw-200 {
+  font-size: 200;
+}
+
+.fw-300 {
+  font-size: 300;
+}
+
+.fw-500 {
+  font-size: 500;
+}
+
+.fw-600 {
+  font-size: 600;
+}
+
+.fw-700 {
+  font-size: 700;
+}
+
+.fw-800 {
+  font-size: 800;
+}
+
+.fw-900 {
+  font-size: 900;
+}
+
+.fs-xs {
+  font-size: 12px;
+}
+
+.fs-s {
+  font-size: 14px;
+}
+
+.fs-stnrd {
+  font-size: 16px;
+}
+
+.fs-md {
+  font-size: 18px;
+}
+
+.fs-lg {
+  font-size: 20px;
+}
+
+.fs-xl {
+  font-size: 24px;
+}
+
+.fs-xxl {
+  font-size: 30px;
+}
+
+.fs-3xl {
+  font-size: 36px;
+}
+
+.fs-4xl {
+  font-size: 48px;
+}
+
+.fs-5xl {
+  font-size: 60px;
+}
+
+body {
+  font-family: "arial";
+  font-weight: 400;
+}
+
+.w-3xs {
+  width: 256px;
+}
+
+.w-2xs {
+  width: 288px;
+}
+
+.w-xs {
+  width: 320px;
+}
+
+.w-s {
+  width: 384px;
+}
+
+.w-stnrd {
+  width: 448px;
+}
+
+.w-md {
+  width: 512px;
+}
+
+.w-lg {
+  width: 576px;
+}
+
+.w-xl {
+  width: 672px;
+}
+
+.w-2xl {
+  width: 768px;
+}
+
+.w-3xl {
+  width: 896px;
+}
+
+.w-4xl {
+  width: 1024px;
+}
+
+.w-5xl {
+  width: 1152px;
+}
+
+.w-6xl {
+  width: 1280px;
+}
+
+.w-full {
+  width: 100%;
+}
+
+.w-auto {
+  width: auto;
+}
+
+.w-half {
+  width: 50%;
+}
+
+.w-25 {
+  width: 25%;
+}
+
+.w-75 {
+  width: 75%;
+}
+
+.m-3xs {
+  margin: 2px;
+}
+
+.p-3xs {
+  padding: 2px;
+}
+
+.m-2xs {
+  margin: 4px;
+}
+
+.p-2xs {
+  padding: 4px;
+}
+
+.m-xs {
+  margin: 8px;
+}
+
+.p-xs {
+  padding: 8px;
+}
+
+.m-s {
+  margin: 12px;
+}
+
+.p-s {
+  padding: 12px;
+}
+
+.m-stnrd {
+  margin: 16px;
+}
+
+.p-stnrd {
+  padding: 16px;
+}
+
+.m-md {
+  margin: 20px;
+}
+
+.p-md {
+  padding: 20px;
+}
+
+.m-lg {
+  margin: 24px;
+}
+
+.p-lg {
+  padding: 24px;
+}
+
+.m-xl {
+  margin: 32px;
+}
+
+.p-xl {
+  padding: 32px;
+}
+
+.m-2xl {
+  margin: 40px;
+}
+
+.p-2xl {
+  padding: 40px;
+}
+
+.m-3xl {
+  margin: 48px;
+}
+
+.p-3xl {
+  padding: 48px;
+}
+
+.m-4xl {
+  margin: 64px;
+}
+
+.p-4xl {
+  padding: 64px;
+}
+
+.m-5xl {
+  margin: 96px;
+}
+
+.p-5xl {
+  padding: 96px;
+}
+
+.mx-3xs {
+  margin: 0px 2px;
+}
+
+.px-3xs {
+  padding: 0px 2px;
+}
+
+.mx-2xs {
+  margin: 0px 4px;
+}
+
+.px-2xs {
+  padding: 0px 4px;
+}
+
+.mx-xs {
+  margin: 0px 8px;
+}
+
+.px-xs {
+  padding: 0px 8px;
+}
+
+.mx-s {
+  margin: 0px 12px;
+}
+
+.px-s {
+  padding: 0px 12px;
+}
+
+.mx-stnrd {
+  margin: 0px 16px;
+}
+
+.px-stnrd {
+  padding: 0px 16px;
+}
+
+.mx-md {
+  margin: 0px 20px;
+}
+
+.px-md {
+  padding: 0px 20px;
+}
+
+.mx-lg {
+  margin: 0px 24px;
+}
+
+.px-lg {
+  padding: 0px 24px;
+}
+
+.mx-xl {
+  margin: 0px 32px;
+}
+
+.px-xl {
+  padding: 0px 32px;
+}
+
+.mx-2xl {
+  margin: 0px 40px;
+}
+
+.px-2xl {
+  padding: 0px 40px;
+}
+
+.mx-3xl {
+  margin: 0px 48px;
+}
+
+.px-3xl {
+  padding: 0px 48px;
+}
+
+.mx-4xl {
+  margin: 0px 64px;
+}
+
+.px-4xl {
+  padding: 0px 64px;
+}
+
+.mx-5xl {
+  margin: 0px 96px;
+}
+
+.px-5xl {
+  padding: 0px 96px;
+}
+
+.my-3xs {
+  margin: 2px 0px;
+}
+
+.py-3xs {
+  padding: 2px 0px;
+}
+
+.my-2xs {
+  margin: 4px 0px;
+}
+
+.py-2xs {
+  padding: 4px 0px;
+}
+
+.my-xs {
+  margin: 8px 0px;
+}
+
+.py-xs {
+  padding: 8px 0px;
+}
+
+.my-s {
+  margin: 12px 0px;
+}
+
+.py-s {
+  padding: 12px 0px;
+}
+
+.my-stnrd {
+  margin: 16px 0px;
+}
+
+.py-stnrd {
+  padding: 16px 0px;
+}
+
+.my-md {
+  margin: 20px 0px;
+}
+
+.py-md {
+  padding: 20px 0px;
+}
+
+.my-lg {
+  margin: 24px 0px;
+}
+
+.py-lg {
+  padding: 24px 0px;
+}
+
+.my-xl {
+  margin: 32px 0px;
+}
+
+.py-xl {
+  padding: 32px 0px;
+}
+
+.my-2xl {
+  margin: 40px 0px;
+}
+
+.py-2xl {
+  padding: 40px 0px;
+}
+
+.my-3xl {
+  margin: 48px 0px;
+}
+
+.py-3xl {
+  padding: 48px 0px;
+}
+
+.my-4xl {
+  margin: 64px 0px;
+}
+
+.py-4xl {
+  padding: 64px 0px;
+}
+
+.my-5xl {
+  margin: 96px 0px;
+}
+
+.py-5xl {
+  padding: 96px 0px;
+}
+
+.space-between {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.center {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.start {
+  display: flex;
+  justify-content: start;
+  align-items: center;
+}
+
+#btn1 {
+  padding: 20px 20px;
+  color: white;
+  font-size: 12px;
+  border: none;
+  border-radius: 5px;
+  margin-inline: 2px;
+  background-color: #0e6cff;
+}
+#btn1:hover {
+  opacity: 50%;
+}
+
+#btn2 {
+  padding: 20px 20px;
+  color: white;
+  font-size: 12px;
+  border: none;
+  border-radius: 5px;
+  margin-inline: 2px;
+  background-color: #ff8700;
+}
+#btn2:hover {
+  opacity: 50%;
+}
+
+#btn3 {
+  padding: 20px 20px;
+  color: white;
+  font-size: 12px;
+  border: none;
+  border-radius: 5px;
+  margin-inline: 2px;
+  background-color: #4caf50;
+}
+#btn3:hover {
+  opacity: 50%;
+}
+
+#header {
+  background-color: #640fc5;
+  padding: 20px 10%;
+}
+
+#navBar a {
+  text-decoration: none;
+  color: #f4f4f4;
+  font-size: 14px;
+}
+
+#navBar h3 {
+  font-weight: 800;
+}
+
+#hero {
+  display: flex;
+}
+
+#hero h1 {
+  font-size: 60px;
+  font-weight: 900;
+  color: #28064f;
+}
+
+#h1Section {
+  margin-top: 100px;
+}
+
+#h1Section p {
+  padding: 15px;
+  color: #f4f4f4;
+  font-weight: 100;
+  font-size: 14px;
+  line-height: 20px;
+}
+
+#hero img {
+  border-radius: 10px;
+  border: 1px solid #b278f5;
+  box-shadow: 0px 6px 77px -3px rgba(0, 0, 0, 0.75);
+  position: relative;
+  bottom: -80px;
+}/*# sourceMappingURL=app.css.map */

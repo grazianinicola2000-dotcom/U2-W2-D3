@@ -1,0 +1,35 @@
+@import url("https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap");
+
+$body-font: "arial";
+$fw-normal: 400;
+$fw: 100, 200, 300, 500, 600, 700, 800, 900;
+
+@each $value in $fw {
+  .fw-#{$value} {
+    font-size: $value;
+  }
+}
+
+$sizes: (
+  xs: 12px,
+  s: 14px,
+  stnrd: 16px,
+  md: 18px,
+  lg: 20px,
+  xl: 24px,
+  xxl: 30px,
+  3xl: 36px,
+  4xl: 48px,
+  5xl: 60px,
+);
+
+@each $name, $value in $sizes {
+  .fs-#{$name} {
+    font-size: $value;
+  }
+}
+
+body {
+  font-family: $body-font;
+  font-weight: $fw-normal;
+}
